@@ -1,0 +1,2 @@
+inaSpeechSegmenter
+tensorflow
